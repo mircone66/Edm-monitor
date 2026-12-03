@@ -1,16 +1,16 @@
 [
   {
-    "timestamp": "2026-12-02T06:27:04.162365",
+    "timestamp": "2026-12-03T10:54:35.191009",
     "data": {
       "notizie": [
         {
-          "titolo": "Sodick Short Circuit Error - CNCARENA FORUM",
+          "titolo": "Sodick Wire EDM problem ?? - CNCARENA FORUM",
           "categoria": "Problemi e Soluzioni",
-          "riassunto": "Sodick have suggested a few fixes like changing main power cables to tank and also cables to T&B heads but nothing has worked. They have also ...",
+          "riassunto": "When I press \"wire guide open\" it goes to the center of the nozzle , but when the guide is closed it is not centered (the wire goes in Y+ ...",
           "importanza": 9,
           "fonte": "https://www.cnczone.com / edm-discussion-general-topics",
-          "data": "2026-12-02",
-          "url": "https://www.cnczone.com/forums/edm-discussion-general-topics/434087-sodick-short-circuit-error.html",
+          "data": "2026-12-03",
+          "url": "https://www.cnczone.com/forums/edm-discussion-general-topics/265420-sodick-wire-edm-problem.html",
           "costruttore": "Sodick"
         },
         {
@@ -19,7 +19,7 @@
           "riassunto": "I am very new to EDM machining. I just took a class on a new Sodick Die Sinker that we have and now I am trying to make some burns.",
           "importanza": 8,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/newbie-problem.110818/",
           "costruttore": "Sodick"
         },
@@ -29,7 +29,7 @@
           "riassunto": "So I am running a MV1200R Mitsubishi Wire EDM and for some reason my tank wont stay filled with water while running a program? ive been ...",
           "importanza": 8,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/mitsubishi-wire-edm-problems.346305/",
           "costruttore": "Mitsubishi"
         },
@@ -39,19 +39,9 @@
           "riassunto": "On our machines if the wire diameter is not set correctly it will not cut the wire,it's on the process control page under PM.",
           "importanza": 8,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/mitsubishi-wire-edm-wire-cut-problems.291211/",
           "costruttore": "Mitsubishi"
-        },
-        {
-          "titolo": "wire edm problem - cncarena forum - Industry Arena",
-          "categoria": "Problemi e Soluzioni",
-          "riassunto": "Had a battery alarm replaced the batteries and alarm will not clear .It appers as the two wires on the bottom battery box have become cut ...",
-          "importanza": 8,
-          "fonte": "https://www.cnczone.com / forums / fanuc / 427592-wi...",
-          "data": "2026-12-02",
-          "url": "https://www.cnczone.com/forums/fanuc/427592-wire-edm-problem.html",
-          "costruttore": null
         },
         {
           "titolo": "CHMER EDM Machine problems - CNCARENA FORUM",
@@ -59,29 +49,29 @@
           "riassunto": "I suggest reloading of machine software check for software backup and parameter on the control cabinet................",
           "importanza": 8,
           "fonte": "https://www.cnczone.com / 81710-cnc-machinist-software",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.cnczone.com/forums/waterjet-general-topics/81710-cnc-machinist-software.html",
           "costruttore": null
         },
         {
-          "titolo": "Fanuc EDM wire Trouble shooting questions : r/machining",
+          "titolo": "wire edm problem - cncarena forum - Industry Arena",
           "categoria": "Problemi e Soluzioni",
-          "riassunto": "We are having trouble having the auto Graphic displaying the toolpath. Is this a setting issue or a software issue?",
+          "riassunto": "Had a battery alarm replaced the batteries and alarm will not clear .It appers as the two wires on the bottom battery box have become cut. ...",
           "importanza": 8,
-          "fonte": "2 comments",
-          "data": "2026-12-02",
-          "url": "https://www.reddit.com/r/machining/comments/1j54oc2/fanuc_edm_wire_trouble_shooting_questions/",
-          "costruttore": "Fanuc"
+          "fonte": "https://www.cnczone.com / forums / fanuc / 427592-wi...",
+          "data": "2026-12-03",
+          "url": "https://www.cnczone.com/forums/fanuc/427592-wire-edm-problem.html",
+          "costruttore": null
         },
         {
-          "titolo": "Any tips to avoid brassing on Fanuc wire edm machine?",
+          "titolo": "Wire breakage.... - Industrial Forum",
           "categoria": "Problemi e Soluzioni",
-          "riassunto": "Im currently trying to align the wire but it looks like the tension setting is breaking the wire. I use an EDM 100 as my active setting for edge ...",
+          "riassunto": "Wire breakage detection pulley is freakin' out !!! Keeps bouncing violently up and down when cutting. Enough to toss wire off pulley and break ...",
           "importanza": 8,
-          "fonte": "10+ comments",
-          "data": "2026-12-02",
-          "url": "https://www.facebook.com/groups/203821949811442/posts/2288774654649484/",
-          "costruttore": "Fanuc"
+          "fonte": "https://www.emastercam.com / ... / Industrial Forum",
+          "data": "2026-12-03",
+          "url": "https://www.emastercam.com/forums/topic/7774-wire-breakage/",
+          "costruttore": null
         },
         {
           "titolo": "Sodick wire EDM taper issues",
@@ -89,7 +79,7 @@
           "riassunto": "If the hole is tapered and not angled, the alignment of the upper guide relative to the lower guide cannot be the issue.",
           "importanza": 8,
           "fonte": "https://www.practicalmachinist.com / forum / threads / s...",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/sodick-wire-edm-taper-issues.396483/",
           "costruttore": "Sodick"
         },
@@ -99,7 +89,7 @@
           "riassunto": "Typical Issues: Wear leads to inconsistent power delivery, causing cutting defects or wire breaks. Flush Nozzles and Nozzle Guides. Sizes: ...",
           "importanza": 8,
           "fonte": "https://www.lemhunter.com / Blog",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.lemhunter.com/news/sodick-wire-edm-parts-replacement-guide-for-precision-and-durability/",
           "costruttore": "Sodick"
         },
@@ -109,7 +99,7 @@
           "riassunto": "Wire breaks, poor surface finish, slow cutting, dimensional errors, and UV axis alarms cause most Mitsubishi Wire EDM downtime Most problems ...",
           "importanza": 8,
           "fonte": "https://wsmtechnology.com / feeds / blog / mitsubishi-...",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://wsmtechnology.com/feeds/blog/mitsubishi-wire-edm-troubleshooting",
           "costruttore": "Mitsubishi"
         },
@@ -119,9 +109,49 @@
           "riassunto": "Mitsubishi EDM failures often trace back to the PD21 power supply board or parameter loss after battery replacement, with the SX20 model showing U700 power ...",
           "importanza": 8,
           "fonte": "https://www.facebook.com / fb-answers / mitsubishi-ed...",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.facebook.com/fb-answers/mitsubishi-edm-failures/",
           "costruttore": "Mitsubishi"
+        },
+        {
+          "titolo": "Problem with old Makino EC7050 wire EDM breaking ...",
+          "categoria": "Problemi per Costruttore",
+          "riassunto": "What I came up with is that the current is uneven , possibly from a defect in the control circuits. A noisy part or bad connection in the ...",
+          "importanza": 8,
+          "fonte": "https://www.practicalmachinist.com / ... / General",
+          "data": "2026-12-03",
+          "url": "https://www.practicalmachinist.com/forum/threads/problem-with-old-makino-ec7050-wire-edm-breaking-wire-at-higher-currents.298912/",
+          "costruttore": "Makino"
+        },
+        {
+          "titolo": "Additive Solves EDM Surface Finish Problem",
+          "categoria": "Problemi per Costruttore",
+          "riassunto": "The additive used in Makino's HQSF TM technology overcomes these shortcomings, the company claims. HQSF TM uses a proprietary non-toxic powder, called µSC. Its ...",
+          "importanza": 8,
+          "fonte": "https://www.makino.com / resources / article / archive",
+          "data": "2026-12-03",
+          "url": "https://www.makino.com/resources/content-library/article/archive/additive-solves-edm-surface-finish-problem/144",
+          "costruttore": "Makino"
+        },
+        {
+          "titolo": "Makino DUO Series Wire EDM Provides Ease of Operation and ...",
+          "categoria": "Problemi per Costruttore",
+          "riassunto": "Makino DUO Series Wire EDM Provides Ease of Operation and Maintenance. Tap to unmute. An error occurred. Try watching this video on www.youtube.com, or enable ...",
+          "importanza": 8,
+          "fonte": "https://www.makino.com",
+          "data": "2026-12-03",
+          "url": "https://www.makino.com/resources/content-library/videos/archive/makino-duo-series-wire-edm-provides-ease-of-operation-and-maintenance/167",
+          "costruttore": "Makino"
+        },
+        {
+          "titolo": "Slightly OT, repair of a Makino wire EDM that eats ...",
+          "categoria": "Problemi e Soluzioni",
+          "riassunto": "The problem with it is that it has begun to break wire easily. It's a 16A machine, but can't be run much above 3A or it eats wire. It may go ...",
+          "importanza": 8,
+          "fonte": "https://bbs.homeshopmachinist.net / ... / Digital Machinist",
+          "data": "2026-12-03",
+          "url": "https://bbs.homeshopmachinist.net/forum/digital-machinist/67409-slightly-ot-repair-of-a-makino-wire-edm-that-eats-wire-need-ideas",
+          "costruttore": "Makino"
         },
         {
           "titolo": "Problem with FANUC Alpha 1iB - EDM Machining",
@@ -129,7 +159,7 @@
           "riassunto": "Problem: The wire curls in the storage box, therefore causing a ''Wire Jamming'' alarm. I have done the full maintence on the ...",
           "importanza": 8,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/problem-with-fanuc-alpha-1ib.194192/",
           "costruttore": "Fanuc"
         },
@@ -139,7 +169,7 @@
           "riassunto": "It sounds like your transformer taps and breaker are the most likely problem. If the machine is able to power up at all with the transformer set ...",
           "importanza": 7,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/problem-with-wire-edm.111121/",
           "costruttore": null
         },
@@ -149,7 +179,7 @@
           "riassunto": "Intermittently it will throw an X-axis crash detected error when there is no crash. This",
           "importanza": 7,
           "fonte": "https://www.practicalmachinist.com / forum / threads / i...",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/intermittent-crash-problem-on-mits.421073/",
           "costruttore": null
         },
@@ -159,49 +189,19 @@
           "riassunto": "- Mechanical tension too high. - Bottom injection misadjusted. - Wire unreeling speed too low. - Bottom head dirty. - Check top power supply ...",
           "importanza": 7,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
+          "data": "2026-12-03",
           "url": "https://www.practicalmachinist.com/forum/threads/wire-breaks-problem-troubleshooting.330242/",
           "costruttore": null
         },
         {
-          "titolo": "EDM Machining | Problems cutting in center",
+          "titolo": "Does Wire EDM change the temper or properties of metal?",
           "categoria": "Problemi e Soluzioni",
-          "riassunto": "The center bore doesn't look clean, its probably not making good contact. Emry or clean the center bore before performing a wire center. sounds ...",
+          "riassunto": "The recast layer and Heat Affected Zone (HAZ) left on workpiece surfaces by the EDM process can be a problem in aerospace applications.",
           "importanza": 7,
           "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
-          "url": "https://www.practicalmachinist.com/forum/threads/problems-cutting-in-center.417973/",
+          "data": "2026-12-03",
+          "url": "https://www.practicalmachinist.com/forum/threads/does-wire-edm-change-the-temper-or-properties-of-metal.325633/",
           "costruttore": null
-        },
-        {
-          "titolo": "wire edm problems with touching coated types",
-          "categoria": "Problemi e Soluzioni",
-          "riassunto": "I believe the coating is marginally or completely non-conductive so the wire cannot consistently tell when it's touched the workpiece.",
-          "importanza": 7,
-          "fonte": "https://www.practicalmachinist.com / forum / threads",
-          "data": "2026-12-02",
-          "url": "https://www.practicalmachinist.com/forum/threads/wire-edm-problems-with-touching-coated-types.262893/",
-          "costruttore": null
-        },
-        {
-          "titolo": "Wire EDM issue : r/Machinists",
-          "categoria": "Problemi e Soluzioni",
-          "riassunto": "The wire is wearing out (eroded) by the time it gets to the bottom. Try changing wire tension. If the tension isn't high enough that wire is ...",
-          "importanza": 7,
-          "fonte": "8 comments",
-          "data": "2026-12-02",
-          "url": "https://www.reddit.com/r/Machinists/comments/1jm9uxg/wire_edm_issue/",
-          "costruttore": null
-        },
-        {
-          "titolo": "Wire EDM breakage issues? : r/Machinists",
-          "categoria": "Problemi e Soluzioni",
-          "riassunto": "I am running an Agie robofill millennium wire EDM for the first time and am having severe wire breaking issues (every few lines of code). Could some of ...",
-          "importanza": 7,
-          "fonte": "8 comments",
-          "data": "2026-12-02",
-          "url": "https://www.reddit.com/r/Machinists/comments/oq86nr/wire_edm_breakage_issues/",
-          "costruttore": "Agie"
         }
       ]
     }
